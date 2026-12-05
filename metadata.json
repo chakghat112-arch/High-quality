@@ -1,0 +1,6 @@
+{
+  "name": "OpenWave",
+  "description": "Discover, legally download, and play high-quality public-domain audio and podcasts offline from Internet Archive and open RSS feeds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
